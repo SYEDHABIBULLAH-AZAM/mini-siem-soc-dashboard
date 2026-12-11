@@ -1,0 +1,4 @@
+{"timestamp":"2026-12-10T08:30:10Z","source":"identity-provider","event_type":"login","username":"riley","source_ip":"2001:db8::24","hostname":"idp-gateway-01","outcome":"success"}
+{"timestamp":"2026-12-10T08:32:04Z","source":"identity-provider","event_type":"mfa_challenge","username":"sam","source_ip":"203.0.113.17","hostname":"idp-gateway-01","outcome":"failure"}
+{"timestamp":"2026-12-10T08:33:15Z","source":"identity-provider","event_type":"mfa_challenge","username":"sam","source_ip":"203.0.113.17","hostname":"idp-gateway-01","outcome":"success"}
+{"timestamp":"2026-12-10T08:39:56Z","source":"directory-audit","event_type":"group_member_added","username":"svc-release","hostname":"directory-01","outcome":"success","group":"Release Administrators"}

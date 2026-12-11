@@ -1,0 +1,17 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Security-Auditing" />
+    <EventID>4625</EventID>
+    <TimeCreated SystemTime="2026-12-10T09:03:00Z" />
+    <EventRecordID>1000</EventRecordID>
+    <Channel>Security</Channel>
+    <Computer>win-fixture.example.test</Computer>
+  </System>
+  <EventData>
+    <Data Name="TargetUserSid">S-1-5-18</Data>
+    <Data Name="TargetUserName">SYSTEM</Data>
+    <Data Name="TargetDomainName">NT AUTHORITY</Data>
+    <Data Name="LogonType">5</Data>
+    <Data Name="IpAddress">-</Data>
+  </EventData>
+</Event>

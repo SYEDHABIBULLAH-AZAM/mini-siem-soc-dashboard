@@ -1,0 +1,66 @@
+# Virtual environments
+.ven/
+.venv/
+venv/
+env/
+.dashboard-venv/
+
+# Python caches, test output, and build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local databases and journal, WAL, and shared-memory files
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Raw Windows logs and local data exports
+*.evtx
+*.evt
+*.etl
+*.log
+*.csv
+*.jsonl
+*.ndjson
+*.xml
+!/sample_data/attack_simulation.csv
+!/sample_data/identity_audit.jsonl
+!/sample_data/ssh_auth.csv
+!/tests/fixtures/windows_4624.xml
+!/tests/fixtures/windows_4625.xml
+real_logs/
+local_data/
+private/
+exports/
+
+# Credentials and machine-specific configuration
+.streamlit/secrets.toml
+secrets.toml
+.env
+.env.*
+.aws/
+credentials.json
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+
+# Local IDE and operating-system files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

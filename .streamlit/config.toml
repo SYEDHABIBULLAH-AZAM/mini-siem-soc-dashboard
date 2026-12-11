@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#57dce9"
+backgroundColor = "#080e18"
+secondaryBackgroundColor = "#142235"
+textColor = "#edf5ff"
+font = "sans serif"
+borderColor = "#26364c"
+showWidgetBorder = true
+
+[server]
+address = "127.0.0.1"
+maxUploadSize = 10
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false

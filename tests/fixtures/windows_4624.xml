@@ -1,0 +1,18 @@
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <System>
+    <Provider Name="Microsoft-Windows-Security-Auditing" />
+    <EventID>4624</EventID>
+    <TimeCreated SystemTime="2026-12-10T09:05:00.1234567Z" />
+    <EventRecordID>1001</EventRecordID>
+    <Channel>Security</Channel>
+    <Computer>win-fixture.example.test</Computer>
+  </System>
+  <EventData>
+    <Data Name="SubjectUserName">unrelated.subject</Data>
+    <Data Name="TargetUserSid">S-1-5-21-111-222-333-1001</Data>
+    <Data Name="TargetUserName">céleste.fixture</Data>
+    <Data Name="TargetDomainName">EXAMPLE</Data>
+    <Data Name="LogonType">10</Data>
+    <Data Name="IpAddress">::ffff:192.0.2.45</Data>
+  </EventData>
+</Event>

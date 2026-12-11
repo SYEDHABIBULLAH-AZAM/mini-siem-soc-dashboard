@@ -1,0 +1,6 @@
+timestamp,source,event_type,username,source_ip,hostname,outcome
+2026-12-10T08:14:01Z,sshd,login,ava,192.0.2.20,linux-bastion-01,success
+2026-12-10T08:21:41Z,sshd,login,buildsvc,198.51.100.42,linux-bastion-01,failure
+2026-12-10T08:22:09Z,sshd,login,buildsvc,198.51.100.42,linux-bastion-01,failure
+2026-12-10T09:23:02+01:00,sshd,login,buildsvc,198.51.100.42,linux-bastion-01,success
+2026-12-10T08:27:44Z,sshd,logout,ava,192.0.2.20,linux-bastion-01,success
