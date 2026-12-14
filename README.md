@@ -1,5 +1,9 @@
 # Mini SIEM
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://mini-siem-soc-dashboard-qxf8jzcuf2yqc6g59sqwle.streamlit.app/)
+
+**[Open the Live Demo](https://mini-siem-soc-dashboard-qxf8jzcuf2yqc6g59sqwle.streamlit.app/)** to explore the dashboard with synthetic authentication data.
+
 Mini SIEM is a Python security monitoring project that turns authentication logs into searchable events and evidence-linked alerts. It brings log parsing, event normalization, time-window detection, and analyst review into one Streamlit dashboard.
 
 The project demonstrates how a small SOC workflow can handle malformed input, resume Windows collection after a restart, and keep real endpoint data separate from a public portfolio demo.
@@ -160,11 +164,13 @@ These screenshots were captured from a disposable local session seeded with the 
 
 ## Streamlit Community Cloud
 
+The [Mini SIEM Live Demo](https://mini-siem-soc-dashboard-qxf8jzcuf2yqc6g59sqwle.streamlit.app/) is hosted on Streamlit Community Cloud.
+
 Use `deploy/streamlit_app.py` as the main file path and select **Python 3.14** in Advanced settings to match the local verification runtime. The root [requirements.txt](requirements.txt) pins the tested Streamlit and Plotly versions. SQLite and the other application imports are provided by Python, and the public app has no PowerShell dependency or required secrets.
 
 The deployment entry point forces synthetic-only mode independently of environment variables. It reads three explicitly named bundled fixtures into an in-memory database. File uploads and the Local Windows Data view are disabled. The deployment-specific [Streamlit configuration](deploy/.streamlit/config.toml) supplies the Cloud server bind, while the [root configuration](.streamlit/config.toml) keeps local launches on loopback. See [Community Cloud file organization](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/file-organization), [configuration precedence](https://docs.streamlit.io/deploy/streamlit-community-cloud/status#repository-file-structure), and [deployment settings](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
 
-Review the files staged for publication and include source code, the bundled synthetic fixtures, and project configuration. Keep local databases, exports, credentials, and screenshots containing real records out of the repository. This configuration has been tested locally with Streamlit AppTest. A hosted Cloud build has yet to be exercised.
+Review the files staged for publication and include source code, the bundled synthetic fixtures, and project configuration. Keep local databases, exports, credentials, and screenshots containing real records out of the repository. Streamlit AppTest covers the synthetic-only deployment entry point.
 
 ## Testing and verification
 
